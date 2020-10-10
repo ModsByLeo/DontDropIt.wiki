@@ -11,7 +11,7 @@ public class DontDropItSupport implements DontDropItApi {
     }
 }
 ```
-3. Add your implementation class as an `doontdropit` entrypoint in your `fabric.mod.json`:
+3. Add your implementation class as a `dontdropit` entrypoint in your `fabric.mod.json`:
 ```json
 "entrypoints": {
   "dontdropit": [
